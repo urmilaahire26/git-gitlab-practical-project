@@ -10,3 +10,4 @@
 7. git switch - Switch branches.
 8. git stash - Temporarily saves changes.
 9. git stash pop - Restores stashed changes.
+10. git reset - Moves the branch to an earlier commit.
