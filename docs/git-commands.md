@@ -8,3 +8,5 @@
 5. git log - View commit history.
 6. git branch - List branches.
 7. git switch - Switch branches.
+8. git stash - Temporarily saves changes.
+9. git stash pop - Restores stashed changes.
